@@ -1,0 +1,12 @@
+:root{
+ --ink:#12101f;--paper:#f4f2ec;--wash:#e7e3f4;--review:#efedf6;--accent:#ffb547;
+ --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+ --hero-button:#ffb547;--hero-button-text:#12101f;
+ --fd-header-paper:#f4f2ec;--fd-header-ink:#12101f;--fd-header-accent:#ffb547;--fd-header-dark:#12101f;
+}
+.scene.photo-hero{--mobile-focal:58% 8%}
+.photo-hero .hero-title{letter-spacing:-.055em}
+.photo-hero .eyebrow{font-family:"IBM Plex Mono",Menlo,Consolas,monospace;letter-spacing:.02em;text-transform:none;color:#ffb547}
+.photo-hero .primary{padding-inline:24px;border-radius:12px;font-weight:600}
+.photo-hero .secondary{text-underline-offset:6px}
+[data-header-trial]{--header-tint:rgb(18 16 31 / .72)}
